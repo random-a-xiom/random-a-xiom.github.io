@@ -1,6 +1,8 @@
 [English](#en) · [Français](#fr)
 
-# Harpoon Idle — Privacy Policy {#en}
+<a id="en"></a>
+
+# Harpoon Idle — Privacy Policy
 
 Last updated: December 31, 2026
 
@@ -127,7 +129,9 @@ Contact for any privacy question or request: **contact.random.a.xiom@gmail.com**
 
 ---
 
-# Harpoon Idle — Politique de confidentialité {#fr}
+<a id="fr"></a>
+
+# Harpoon Idle — Politique de confidentialité
 
 Dernière mise à jour : 31 décembre 2026
 
